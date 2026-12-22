@@ -1,35 +1,57 @@
-<img width="734" alt="Screenshot 2024-08-11 at 7 54 21 PM" src="https://github.com/user-attachments/assets/b2d1b509-f7aa-4624-b6ed-eac8dc7dde02">
+# SecuCrypt
 
-# 🔐 SecuCrypt  
+An educational command-line cryptography tool built with Python to explore symmetric encryption, hashing, and text encoding.
 
-SecuCrypt is a **command-line cryptography tool** built in Python that makes it simple to **encrypt, decrypt, and hash text** using industry-standard algorithms.  
-Designed for both **learning and lightweight cryptographic tasks**, SecuCrypt provides a clean, interactive terminal interface with enhanced visual output.  
+## Preview
 
----
+![SecuCrypt Terminal Interface](https://github.com/user-attachments/assets/b2d1b509-f7aa-4624-b6ed-eac8dc7dde02)
 
-## 🚀 Key Highlights  
-- 🎨 **Interactive Console UI** with ASCII art and styled output using `rich`  
-- 🔄 **Text Conversion** between ASCII and hexadecimal formats  
-- 🔑 **Encryption & Hashing Support:** AES, DES, MD5, SHA-1, SHA-256  
-- 🧭 **User-Friendly Menu** for selecting algorithms and operations  
-- 📚 Great for **educational use** or quick testing of cryptographic functions  
+## Features
 
----
+- AES encryption (CBC mode)
+- DES encryption (CBC mode)
+- MD5, SHA-1, and SHA-256 hashing
+- Text and hexadecimal conversion utilities
+- Interactive terminal interface with Rich
+- Terminal-width-aware interface presentation
 
-## 🛠️ Tech Stack  
-- **Core:** Python  
-- **Libraries:**  
-  - `rich` → styled console output  
-  - `shutil` → terminal size detection  
-  - `binascii` → ASCII ↔ Hex conversions  
-  - `PyCryptodome` → encryption & hashing  
+## Tech Stack
 
----
+- Python
+- PyCryptodome — cryptographic operations
+- Rich — interactive terminal interface
+- binascii — hexadecimal conversions
 
-## 📦 Installation  
-Clone the repository and install dependencies:  
+## Getting Started
+
+### Prerequisites
+
+- Python 3.12 or newer
+- pip
+
+### Installation
 
 ```bash
-git clone https://github.com/your-username/SecuCrypt.git
+git clone https://github.com/RaeOfProCode/SecuCrypt.git
 cd SecuCrypt
+
+python3 -m venv .venv
+source .venv/bin/activate
+
 pip install -r requirements.txt
+python secucrypt.py
+```
+
+## Security Limitations
+
+SecuCrypt is an educational project and is not intended for production security applications or protecting sensitive information.
+
+DES, MD5, and SHA-1 are included for historical and educational purposes. The current CBC encryption implementation does not provide authentication or preserve the initialization vector in its output.
+
+## Potential Improvements
+
+- Authenticated encryption using AES-GCM
+- Encryption and decryption round-trip support
+- Improved input validation and error handling
+- Automated unit testing
+- Separation of cryptographic logic from the terminal interface
